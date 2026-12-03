@@ -12,9 +12,9 @@ I am an aspiring **Data Analyst and MIS Professional** focused on turning raw da
   <a href="https://www.linkedin.com/in/sayantann/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://www.datacamp.com/portfolio/sayantannaha6" target="_blank">
+  <!-- <a href="https://www.datacamp.com/portfolio/sayantannaha6" target="_blank">
     <img src="https://img.shields.io/badge/Data_Portfolio-30D7C9?style=for-the-badge&logo=datacamp&logoColor=white" alt="Data Science Portfolio"/>
-  </a>
+  </a> -->
   <a href="https://bold.pro/my/sayantan-naha" target="_blank">
     <img src="https://img.shields.io/badge/Web_Resume-FF69B4?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Web-based Resume"/>
   </a>
